@@ -1,0 +1,285 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  transition: background-color 0.5s ease;
+}
+/* header and nav styles */
+
+header {
+  background-image: url("assets/hero.jpg");
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#header-info {
+  margin: auto;
+  color: white;
+  text-align: center;
+  text-shadow: 1px 1px 3px black;
+  padding: 1rem;
+}
+
+#header-info h1,
+#header-info p {
+  margin-bottom: 2rem;
+}
+
+#header-info a {
+  text-decoration: none;
+  color: black;
+  background-color: white;
+  padding: 1rem;
+  text-shadow: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+#header-info a:hover {
+  font-style: italic;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+  /* border-bottom: 1px solid yellow; */
+  padding: 1rem 5rem;
+  font-size: 1.2rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+nav ul a,
+nav ul li {
+  color: white;
+  text-decoration: none;
+  list-style-type: none;
+}
+
+nav .logo {
+  color: white;
+}
+
+/* about styles */
+
+#about {
+  max-width: 980px;
+  height: 100vh;
+  margin: auto;
+  padding-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-div {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.about-text {
+  width: 55ch;
+}
+
+#about img,
+#about iframe {
+  border: 2px solid black;
+  height: 196px;
+  width: 261px;
+  object-fit: cover;
+}
+
+/* shop styles */
+
+#shop {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  max-width: 960px;
+  padding: 5rem;
+  margin: auto;
+  gap: 1rem;
+}
+.card {
+  height: 300px;
+  border: 2px solid lime;
+  border-radius: 12px;
+  background-color: white;
+  color: black;
+}
+
+.card img {
+  width: 100%;
+  height: 50%;
+  border-radius: 12px 12px 0 0;
+  object-fit: contain;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 3rem 1rem;
+}
+
+.product-info button,
+#cart button {
+  background-color: greenyellow;
+  border-radius: 12px;
+  border: 2px solid black;
+  padding: 0.5rem;
+  align-self: flex-end;
+}
+
+.product-info button:hover,
+#cart button:hover {
+  font-style: italic;
+}
+
+#cart {
+  padding: 1rem;
+  border: 3px solid lime;
+  border-radius: 8px;
+  width: 740px;
+  margin: auto;
+  margin-bottom: 5rem;
+  display: flex;
+  justify-content: space-around;
+}
+
+#cart h3 {
+  text-decoration: underline;
+}
+
+#cart-info {
+  display: flex;
+  flex-direction: column;
+}
+
+#cart-info li {
+  list-style-type: none;
+  color: gray;
+}
+
+/* Form styles */
+
+#contact h3 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin: auto;
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+  border: 3px solid lime;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+form input,
+form textarea,
+form button {
+  margin: 1rem 0;
+  border-radius: 8px;
+  border: 1px solid gray;
+}
+
+form input {
+  padding: 0.7rem;
+}
+
+form textarea {
+  padding: 1.5rem;
+}
+
+form button {
+  color: black;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  padding: 0.7rem;
+  background-color: lime;
+  font-size: 1.2rem;
+}
+
+form button:hover {
+  font-style: italic;
+}
+
+.required {
+  color: lime;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.preferred-contact {
+  display: flex;
+  flex-direction: column;
+  padding-left: 1rem;
+  border-radius: 8px;
+}
+
+/* error message styles */
+#phoneError,
+#nameError,
+#emailError,
+#commentError {
+  color: orange;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+/* success message styles */
+.successMessage {
+  border: 3px solid lime;
+  border-radius: 8px;
+  width: 50%;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* footer styles */
+
+footer {
+  width: 100%;
+  background-color: rgb(31, 31, 31);
+  height: 5rem;
+  color: lime;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+footer a {
+  text-decoration: none;
+  color: lime;
+}
+
+/* Dark Mode Styles */
+
+.darkMode {
+  background-color: rgb(31, 31, 31);
+  color: lime;
+}
+
+#cart.darkMode {
+  background-color: white;
+  color: black;
+}
